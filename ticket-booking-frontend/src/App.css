@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Main title */
+
+h1 {
+    text-align: center;
+    color: #e74c3c;
+    /* Red */
+    margin-bottom: 20px;
+}
+
+
+/* Section headings default */
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+/* Event Details heading */
+
+.event-heading {
+    color: #27ae60;
+    /* Green */
+}
+
+
+/* Booking Form heading */
+
+.form-heading {
+    color: #2980b9;
+    /* Blue */
+}
+
+
+/* Booking List heading */
+
+.list-heading {
+    color: #8e44ad;
+    /* Purple */
+}
+
+
+/* Card styling */
+
+.card {
+    max-width: 600px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+/* Form styling */
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+
+/* Booking list styling */
+
+.booking-list {
+    max-width: 500px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.booking-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
